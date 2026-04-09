@@ -1,10 +1,8 @@
 
-**BATC-Portsdown-PiHat-SDK** - PREVIEW
+**BATC-Portsdown-PiHat-SDK** - PREVIEW ONLY.  This project is no longer active.
 
 BATC Portsdown Raspberry Pi PiHat SDK - Preliminary Information can be found
 https://www.hackster.io/DitroniX/batc-raspberry-pi-portsdown-controller-sdk-545ba5 
-
-***SDK available - January 2025***   Please contact us for further details.
 
 ![BATC Portsdown Repeater PiHat SDK Beta Board on Raspberry Pi 5](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/blob/main/Datasheets%20and%20Information/DitroniX.net%20Raspberry%20Pi%205%20-%20PiHat%20Fitted.jpg)
 BATC Portsdown Repeater PiHat SDK Alpha Board on Raspberry Pi 5
