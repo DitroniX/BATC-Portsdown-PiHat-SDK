@@ -1,6 +1,8 @@
 
 **BATC-Portsdown-PiHat-SDK** - PREVIEW ONLY.  This project is no longer active.
 
+UPDATE: 20th April 2026.  This evaluation board is no longer supported.
+
 BATC Portsdown Raspberry Pi PiHat SDK - Preliminary Information can be found
 https://www.hackster.io/DitroniX/batc-raspberry-pi-portsdown-controller-sdk-545ba5 
 
