@@ -1,6 +1,12 @@
 
 **BATC-Portsdown-PiHat-SDK** - PREVIEW ONLY.  This project is no longer active.
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/batc-portsdown-pihat/) · [Code docs](https://docs.ditronix.net/code/BATC-Portsdown-PiHat-SDK/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
+<!-- /ditronix-guide-links -->
+
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
 BATC Portsdown Raspberry Pi PiHat SDK - Preliminary Information can be found
@@ -76,4 +82,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-
