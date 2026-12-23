@@ -4,7 +4,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/batc-portsdown-pihat/) · [Code docs](https://docs.ditronix.net/code/BATC-Portsdown-PiHat-SDK/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
+[Project overview](https://docs.ditronix.net/projects/batc-portsdown-pihat/) · [Code docs](https://docs.ditronix.net/code/BATC-Portsdown-PiHat-SDK/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki/Updates) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
 <!-- /ditronix-guide-links -->
 
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.

@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **BATC Portsdown PiHat**. C
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/batc-portsdown-pihat/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
+[Project overview](https://docs.ditronix.net/projects/batc-portsdown-pihat/) · [GitHub Wiki](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/wiki/Updates) · [Discussions](https://github.com/DitroniX/BATC-Portsdown-PiHat-SDK/discussions)
 <!-- /ditronix-guide-links -->
 
 This folder currently contains documentation. There are no example source files in this folder.
